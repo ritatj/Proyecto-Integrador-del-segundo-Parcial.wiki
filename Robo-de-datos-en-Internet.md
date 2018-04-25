@@ -10,5 +10,7 @@ _Otras situaciones frecuentes son aquellas en que la suplantación de identidad 
 
 **Utilizar los datos de una persona (nombre, teléfono, dirección) para colgar anuncios en páginas de contactos o webs de contenido sexual, con la intención de que la víctima empiece a recibir llamadas y mensajes molestos u obscenos que no sabe de dónde salen**. 
 
+![](https://www.infobae.com/new-resizer/RDxH6W_srnE4yVMdQ4s9kjlNHGI=/600x0/filters:quality(100)/arc-anglerfish-arc2-prod-infobae.s3.amazonaws.com/public/CIA7Q2CLJFAEJPG6W5ZGZE2IVA)
+
 
 
