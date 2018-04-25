@@ -22,3 +22,5 @@ PORALCANCE
 * Redes de área amplia, o WAN (Wide Area Network), son redes informáticas que se extienden sobre un área geográfica extensa utilizando medios como: satélites, cables interoceánicos, Internet, fibras ópticas públicas, entre otros.
 
 * Red de área local virtual, o VLAN (Virtual LAN), es un grupo de computadoras con un conjunto común de recursos y requerimientos a compartir y, que se comunican como si estuvieran adjuntos a una división lógica de redes de computadoras en la cual todos los nodos pueden alcanzar a los otros por medio de broadcast en la capa de enlace de datos, a pesar de su diversa localización física.
+
+![](https://image.slidesharecdn.com/redeseinternet-160426142023/95/redes-e-internet-1-638.jpg)
